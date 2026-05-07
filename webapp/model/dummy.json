@@ -1,0 +1,102 @@
+[
+  {
+    "vbeln": "0000001001",
+    "auart": "OR",
+    "audat": "20251025",
+    "kunnr": "10000001",
+    "netwr": 5450.75,
+    "waerk": "USD",
+    "vkorg": "1000",
+    "erdat": "20251025"
+  },
+  {
+    "vbeln": "0000001002",
+    "auart": "OR",
+    "audat": "20251026",
+    "kunnr": "10000002",
+    "netwr": 12500.00,
+    "waerk": "EUR",
+    "vkorg": "1000",
+    "erdat": "20251026"
+  },
+  {
+    "vbeln": "0000001003",
+    "auart": "AG",
+    "audat": "20251026",
+    "kunnr": "10000003",
+    "netwr": 789.99,
+    "waerk": "GBP",
+    "vkorg": "2000",
+    "erdat": "20251026"
+  },
+  {
+    "vbeln": "0000001004",
+    "auart": "OR",
+    "audat": "20251027",
+    "kunnr": "10000004",
+    "netwr": 25600.50,
+    "waerk": "USD",
+    "vkorg": "3000",
+    "erdat": "20251027"
+  },
+  {
+    "vbeln": "0000001005",
+    "auart": "RE",
+    "audat": "20251027",
+    "kunnr": "10000001",
+    "netwr": -545.00,
+    "waerk": "USD",
+    "vkorg": "1000",
+    "erdat": "20251027"
+  },
+  {
+    "vbeln": "0000001006",
+    "auart": "OR",
+    "audat": "20251028",
+    "kunnr": "10000005",
+    "netwr": 9870.25,
+    "waerk": "EUR",
+    "vkorg": "2000",
+    "erdat": "20251028"
+  },
+  {
+    "vbeln": "0000001007",
+    "auart": "IN",
+    "audat": "20251028",
+    "kunnr": "10000006",
+    "netwr": 0.00,
+    "waerk": "USD",
+    "vkorg": "3000",
+    "erdat": "20251028"
+  },
+  {
+    "vbeln": "0000001008",
+    "auart": "OR",
+    "audat": "20251029",
+    "kunnr": "10000002",
+    "netwr": 150.00,
+    "waerk": "EUR",
+    "vkorg": "1000",
+    "erdat": "20251029"
+  },
+  {
+    "vbeln": "0000001009",
+    "auart": "AG",
+    "audat": "20251029",
+    "kunnr": "10000007",
+    "netwr": 3000.00,
+    "waerk": "JPY",
+    "vkorg": "2000",
+    "erdat": "20251029"
+  },
+  {
+    "vbeln": "0000001010",
+    "auart": "OR",
+    "audat": "20251030",
+    "kunnr": "10000008",
+    "netwr": 4500.00,
+    "waerk": "USD",
+    "vkorg": "1000",
+    "erdat": "20251030"
+  }
+]

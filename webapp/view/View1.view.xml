@@ -1,0 +1,76 @@
+<mvc:View
+    controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:html="http://www.w3.org/1999/xhtml">
+    <Page id="_IDGenPage" title="BI Platform Selector">
+    <customHeader>
+        <Toolbar id="_IDGenToolbar">
+            <!-- <Image id="sapLogo" src="/img/sap_logo.png" width="55px" height="60px"/> -->
+            <Image id="sapocomLogo" src="/img/sapocom_logo.png" width="41px" height="35px"/>
+            <ToolbarSpacer id="_IDGenToolbarSpacer1" width="10px" />
+            <Title id="_IDGenTitle" text="BI Platform Selector" level="H2" />
+        </Toolbar>
+    </customHeader>
+        <VBox id="_IDGenVBox" alignItems="Center" class="sapUiSmallMargin">
+            <Text id="_IDGenText1" text="Select Analytics Platform"/>
+            <Select id="platformSelect" width="300px" selectedKey="powerbi">
+                <core:Item id="_IDGenItem1" key="powerbi" text="Power BI"/>
+                <core:Item id="_IDGenItem2" key="tableau" text="Tableau"/>
+                <core:Item id="_IDGenItem3" key="sac" text="SAP Analytics Cloud"/>
+                <core:Item id="_IDGenItem4" key="databricks" text="Databricks"/>
+            </Select>
+            <HBox id="_IDGenHBox" class="sapUiSmallMarginTop" width="100%" justifyContent="SpaceBetween">
+                <HBox id="_IDGenHBoxLeft">
+                    <Button id="_IDGenButton" text="Fetch Data" press=".onShowData"/>
+                    <Button id="_IDGenButton1" text="Export CSV" press=".onCsvButtonPress" icon="sap-icon://download" type="Accept" class="sapUiTinyMarginBegin"/>
+                    <Button id="_IDGenButton3" text="Show Charts" press=".onShowCharts" icon="sap-icon://line-chart" type="Emphasized" class="sapUiTinyMarginBegin"/>
+                    <Button id="_IDGenButton2" text="Open BI Tool" press=".onOpenDashboard" type="Emphasized" class="sapUiTinyMarginBegin"/>
+                </HBox>
+                <HBox id="_IDGenHBox1">
+                    <Button id="filterButton" text="Advance Filters" icon="sap-icon://filter" type="Default" press=".onFilterButtonPress" class="sapUiTinyMarginEnd"/>
+                    <Button id="_IDGenButton4" text="Sort Data" press=".onSortButtonPress" icon="sap-icon://sort" type="Default"/>
+                </HBox>
+            </HBox>
+
+            <!--  FIXED FILTER BAR - ALWAYS VISIBLE AFTER DATA LOAD -->
+            <VBox id="persistentFilterBar" visible="false" class="sapUiMediumMarginTop">
+                <HBox id="_IDGenHBox3" class="sapUiMediumMarginBottom" justifyContent="SpaceBetween" alignItems="Center">
+                    <Text id="_IDGenText" text="" class="sapUiLargeBold"/>
+                    <Button id="clearAllQuickFilters" 
+                            text="Clear All" 
+                            icon="sap-icon://clear-filter" 
+                            type="Reject" 
+                            press=".onClearAllQuickFilters"/>
+                </HBox>
+                <HBox id="quickFilterContainer" wrap="Wrap" class="sapUiMediumMarginBottom">
+                    <!--  DYNAMIC FILTERS APPEAR HERE -->
+                </HBox>
+            </VBox>
+
+            <!-- RECORD COUNTER -->
+            <HBox id="recordCounterBar" visible="false" justifyContent="SpaceBetween" alignItems="Center" width="1800px" class="sapUiSmallMarginTop sapUiSmallMarginBottom">
+                <HBox id="_IDGenHBox2" alignItems="Center">
+                    <Text id="_IDGenText3" text="📑 Showing " class="sapUiTinyMarginEnd"/>
+                    <ObjectNumber id="recordCounter" number="0" emphasized="true" class="sapUiTinyMarginEnd"/>
+                    <Text id="_IDGenText4" text=" records" class="sapUiTinyMarginEnd"/>
+                    <Text id="filterIndicator" text="" class="sapUiSmallMarginBegin"/>
+                </HBox>
+                
+            </HBox>
+
+            <ScrollContainer
+                id="tableScrollContainer"
+                height="520px"
+                width="1800px"
+                vertical="true"
+                horizontal="false"
+                visible="false"
+                class="sapUiTinyMarginBeginEnd">
+                <Table id="salesTable" width="100%" fixedLayout="false"/>
+            </ScrollContainer>
+            <core:HTML id="chartsIframe" visible="false" content=""/>
+        </VBox>
+    </Page>
+</mvc:View>
